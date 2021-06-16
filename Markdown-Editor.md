@@ -52,9 +52,15 @@ This section covers how to create ordered and unordered (bulleted and numbered) 
 ### Ordered and Unordered Lists
 To create ordered and unordered lists, click one of the two buttons circled in the image below. The left is the unordered (bulleted) list and the right is the ordered (numbered) list. Pressing either of these buttons will make the entire line that you're working on part of the list item.
 
-![subscript and superscript buttons](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/lists.png)
+![ordered and unordered list buttons](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/lists.png)
 
 After pressing these buttons, if you press enter to go to the next line, the list will stay active so that it's easy to continuously add items to the list. Once you finish making your desired list, press enter to go to the next line down and re-click whichever list you have active (ordered or unordered) to disable it.
 
 ### Indentation
-Once you've created a list of more than one item, whether that be ordered or unordered, you can then use the indent feature on all items in the list except the first. The buttons to accomplish this task are circled in the image below. On the left is the indent button and on the right is the outdent button.
+Once you've created a list of more than one item, whether that be ordered or unordered, you can then use the indent feature on all items in the list except the first. Once you've indented, if you decide you want to go back a layer you can use the outdent feature to do so. The buttons to accomplish this task are circled in the image below. On the left is the indent button and on the right is the outdent button.
+
+![indentation buttons](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/indentation.png)
+
+Shortcuts for indenting and outdenting:
+* Indenting: use tab
+* Outdenting: use shift+tab
