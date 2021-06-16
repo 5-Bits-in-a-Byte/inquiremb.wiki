@@ -50,4 +50,8 @@ Subscript and superscript can be added to your question/announcement using the b
 This section covers how to create ordered and unordered (bulleted and numbered) lists, as well as how to use the indentation that goes with them. 
 
 ### Ordered and Unordered Lists
-To create ordered and unordered lists, click one of the two buttons circled in the image below. The left is the unordered (bulleted) list and the right is the ordered (numbered) list. Pressing this button will make the entire line that you're working on part of the list item.
+To create ordered and unordered lists, click one of the two buttons circled in the image below. The left is the unordered (bulleted) list and the right is the ordered (numbered) list. Pressing either of these buttons will make the entire line that you're working on part of the list item.
+
+![subscript and superscript buttons](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/lists.png)
+
+After pressing these buttons, if you press enter to go to the next line, the list will stay active so that it's easy to continuously add items to the list. Once you finish making your desired list, press enter to go to the next line down and re-click whichever list you have active (ordered or unordered) to disable it.
