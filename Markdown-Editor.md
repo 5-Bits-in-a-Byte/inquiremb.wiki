@@ -29,10 +29,10 @@ This editor allows for a multitude of options that a developer can choose to imp
 ## Basic Text Editing
 This section covers how to make basic edits to the text in your question/announcement using the **bold**, *italic*, <u>underline</u>, ~~strikethrough~~, <sub>subscript</sub>, and <sup>superscript</sup> options.
 
-### Bold, Italic, Underline, and Strikethrough
-To bold, italicize, underline, or strikethrough your text, simply click one of the four buttons that are circled in the image below and then start typing. From left to right, these buttons are bold, italicize, underline, and strikethrough.
+### Bold, Italic, Underline, Strikethrough, and Monospace Typing
+To bold, italicize, underline, strikethrough, or monospace your text, simply click one of the five buttons that are circled in the image below and then start typing. From left to right, these buttons are bold, italicize, underline, strikethrough, and monospace.
  
-![markdown bold through strikethrough](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/Bold-strikethrough.png)
+![markdown bold through monospace](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/bold-monospace.png)
 
 If you have already typed some text and decide you want to edit it further with one of these four options, all you need to do is highlight what you want to edit and then click one or more of these options.
 
@@ -61,6 +61,6 @@ Once you've created a list of more than one item, whether that be ordered or uno
 
 ![indentation buttons](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/indentation.png)
 
-Shortcuts for indenting and outdenting:
-* Indenting: use tab
-* Outdenting: use shift+tab
+Keyboard shortcuts for indenting and outdenting:
+* Indenting: tab
+* Outdenting: shift+tab
