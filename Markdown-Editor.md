@@ -27,6 +27,19 @@ This editor allows for a multitude of options that a developer can choose to imp
 <sub>\* Note: Indent and Outdent only work with lists. This is something the react-draft-wysiwyg creators are currently working to change according to [this blog post](https://github.com/jpuri/react-draft-wysiwyg/issues/451).</sub>
 
 ## Basic Text Editing
-This section covers how to make basic edits to the text in your question/announcement using **bold**, *italic*, <u>underline</u>, ~~strikethrough~~, <sub>subscript</sub>, and <sup>superscript</sup>.
-#### Bold, Italic, Underline, and Strikethrough
+This section covers how to make basic edits to the text in your question/announcement using the **bold**, *italic*, <u>underline</u>, ~~strikethrough~~, <sub>subscript</sub>, and <sup>superscript</sup> options.
 
+### Bold, Italic, Underline, and Strikethrough
+To bold, italicize, underline, or strikethrough your text, simply click one of the four buttons that are circled in the image below and then start typing. From left to right, these buttons are bold, italicize, underline, and strikethrough.
+ 
+![markdown bold through strikethrough](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/Bold-strikethrough.png)
+
+If you have already typed some text and decide you want to edit it further with one of these four options, all you need to do is highlight what you want to edit and then click one or more of these options.
+
+Additionally, for bold, italics, and underlined text, you can use keyboard shortcuts to make things faster for yourself. The shortcuts are as follows:
+* Bold: Ctrl+B (Windows) or Cmd+B (Mac)
+* Italics: Ctrl+I (Windows) or Cmd+I (Mac)
+* Underlined: Ctrl+U (Windows) or Cmd+U (Mac)
+
+### Subscript and Superscript
+Subscript and superscript can be added to your question/announcement using the buttons circled in the image below. On the left is the button for superscript and on the right is the button for subscript. Before you click one of these buttons, type out what you want to be subscripted/superscripted. Once it's typed, highlight the desired portion and then click the respective button.
