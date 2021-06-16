@@ -34,7 +34,7 @@ To bold, italicize, underline, strikethrough, or monospace your text, simply cli
  
 ![markdown bold through monospace](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/bold-monospace.png)
 
-If you have already typed some text and decide you want to edit it further with one of these four options, all you need to do is highlight what you want to edit and then click one or more of these options.
+If you have already typed some text and decide you want to edit it further with one of these five options, all you need to do is highlight what you want to edit and then click one or more of these options.
 
 Additionally, for bold, italics, and underlined text, you can use keyboard shortcuts to make things faster for yourself. The shortcuts are as follows:
 * Bold: Ctrl+B (Windows) or Cmd+B (Mac)
@@ -64,3 +64,20 @@ Once you've created a list of more than one item, whether that be ordered or uno
 Keyboard shortcuts for indenting and outdenting:
 * Indenting: tab
 * Outdenting: shift+tab
+
+## Links
+This section covers how to create links. In the current state of our website, unlinking doesn't have any functionality.
+
+To create a link, click the link button that is to the right of the outdent button shown in the image from the Indentation section above. Once you click this button, a window like the one shown in the image below should pop up.
+
+![link creation image](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/links.png)
+
+The link title is the text that will appear in the text box for your question/announcement and the target is the actual URL you want to link to.
+
+## Emojis
+
+## Undo and Redo
+
+## Headers
+
+## Block Editors
