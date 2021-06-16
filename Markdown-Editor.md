@@ -42,4 +42,12 @@ Additionally, for bold, italics, and underlined text, you can use keyboard short
 * Underlined: Ctrl+U (Windows) or Cmd+U (Mac)
 
 ### Subscript and Superscript
-Subscript and superscript can be added to your question/announcement using the buttons circled in the image below. On the left is the button for superscript and on the right is the button for subscript. Before you click one of these buttons, type out what you want to be subscripted/superscripted. Once it's typed, highlight the desired portion and then click the respective button.
+Subscript and superscript can be added to your question/announcement using the buttons circled in the image below. On the left is the button for superscript and on the right is the button for subscript. Before you click one of these buttons, type out what you want to be subscripted/superscripted. Once it's typed, highlight the desired portion and then click the appropriate button.
+
+![subscript and superscript buttons](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/sub-superscript.png)
+
+## Lists and Indentation
+This section covers how to create ordered and unordered (bulleted and numbered) lists, as well as how to use the indentation that goes with them. 
+
+### Ordered and Unordered Lists
+To create ordered and unordered lists, click one of the two buttons circled in the image below. The left is the unordered (bulleted) list and the right is the ordered (numbered) list. Pressing this button will make the entire line that you're working on part of the list item.
