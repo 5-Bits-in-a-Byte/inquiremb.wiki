@@ -72,9 +72,10 @@ To create a link, click the link button that is to the right of the outdent butt
 
 ![link creation image](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/links.png)
 
-The link title is the text that will appear in the text box for your question/announcement and the target is the actual URL you want to link to.
+The link title is the text that will appear in the text box for your question/announcement and the link target is the actual URL you want to link to.
 
 ## Emojis
+To use emojis in your question/announcement click on the smiley face button located to the right of the unlink button and to the left of the undo button. 
 
 ## Undo and Redo
 
