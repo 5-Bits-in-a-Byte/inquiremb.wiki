@@ -75,9 +75,16 @@ To create a link, click the link button that is to the right of the outdent butt
 The link title is the text that will appear in the text box for your question/announcement and the link target is the actual URL you want to link to.
 
 ## Emojis
-To use emojis in your question/announcement click on the smiley face button located to the right of the unlink button and to the left of the undo button. 
+To use emojis in your question/announcement click on the smiley face button located to the right of the unlink button and to the left of the undo button (which is circled in the image below). After you click the button, a popup window with the different emoji options should open up like the one shown in the image below. From here, simply select the emoji you want to use and it will automatically place it in the text box for you.
+
+![emoji image](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/emojis.png)
 
 ## Undo and Redo
+To undo or redo something you typed, click the appropriate curved arrow buttons circled in the image below. On the left is the undo button and on the right is the redo button. Undo is used to take away something you just typed and redo is used to put what you just undid back into the text box.
+
+![undo/redo buttons](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/undo-redo.png)
+
+The keyboard shortcut for undoing something is Ctrl+Z (Windows) or Cmd+Z (Mac).
 
 ## Headers
 
