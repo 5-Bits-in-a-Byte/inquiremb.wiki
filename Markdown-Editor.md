@@ -27,7 +27,7 @@ This editor allows for a multitude of options that a developer can choose to imp
 <sub>\* Note: Indent and Outdent only work with lists. This is something the react-draft-wysiwyg creators are currently working to change according to [this blog post](https://github.com/jpuri/react-draft-wysiwyg/issues/451).</sub>
 
 ## Basic Text Editing
-This section covers how to make basic edits to the text in your question/announcement using the **bold**, *italic*, <u>underline</u>, ~~strikethrough~~, <sub>subscript</sub>, and <sup>superscript</sup> options.
+This section covers how to make basic edits to the text in your question/announcement using the **bold**, *italic*, <u>underline</u>, ~~strikethrough~~, ``monospace``, <sub>subscript</sub>, and <sup>superscript</sup> options.
 
 ### Bold, Italic, Underline, Strikethrough, and Monospace Typing
 To bold, italicize, underline, strikethrough, or monospace your text, simply click one of the five buttons that are circled in the image below and then start typing. From left to right, these buttons are bold, italicize, underline, strikethrough, and monospace.
