@@ -93,6 +93,13 @@ There are six different header types you can use: H1, H2, H3, H4, H5, and H6. Th
 
 To use these different headers, click the dropdown located at the far right of the toolbar in the editor. From here you should see all of the options from H1 to H6 (circled in the image above), as well as a couple more options that will be discussed in the next section. Clicking one of these six header options will make the entire line you're working on become a header.
 
-To disable the header and turn it back into normal text, simply click the Normal option located at the top of the dropdown (above the red circle in the image above).
+To disable the header and turn it back into normal text simply click the Normal option located at the top of the dropdown menu (above the red circle in the image above) or use the undo button as discussed in the Undo and Redo section.
 
-## Block Editors
+## Block Quotes and Code Blocks
+You can find the options to create block quotes and code blocks at the bottom of the dropdown menu located on the far right of the toolbar. This is shown in the image below.
+
+![block quotes and code blocks](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/block-editors.png)
+
+To create a block quote or code block with multiple lines, use shift+enter to stay inside the block quote/code block.
+
+To undo the block quote or code block, click the Normal option located at the top of the dropdown menu or use the undo button as discussed in the Undo and Redo section.
