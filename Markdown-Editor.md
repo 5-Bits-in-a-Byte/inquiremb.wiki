@@ -87,5 +87,12 @@ To undo or redo something you typed, click the appropriate curved arrow buttons 
 The keyboard shortcut for undoing something is Ctrl+Z (Windows) or Cmd+Z (Mac).
 
 ## Headers
+There are six different header types you can use: H1, H2, H3, H4, H5, and H6. The lower the number, the larger the size of the text will be. For example, H1 text will be the largest of the six headers and H6 text will be the smallest. This is shown in the example image below.
+
+![headers](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/headers.png)
+
+To use these different headers, click the dropdown located at the far right of the toolbar in the editor. From here you should see all of the options from H1 to H6 (circled in the image above), as well as a couple more options that will be discussed in the next section. Clicking one of these six header options will make the entire line you're working on become a header.
+
+To disable the header and turn it back into normal text, simply click the Normal option located at the top of the dropdown (above the red circle in the image above).
 
 ## Block Editors
