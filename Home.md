@@ -7,4 +7,4 @@ This wiki is still a work in progress. Many pages are unfinished, or out of date
 Having problems? Feel free to contact us using the info bellow:
 
   * [Seth T.  ~ Seth.tal255@gmail.com](mailto:seth.tal255@gmail.com)
-  * [Brian G. ~ ****]()
+  * [Brian G. ~ brianfunnarson14@gmail.com](mailto:brianfunnarson14@gmail.com)
