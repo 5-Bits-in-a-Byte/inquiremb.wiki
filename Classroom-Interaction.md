@@ -25,9 +25,9 @@ This button should take you to the draft area for Polls (like shown in the image
 ![poll draft area](https://github.com/5-Bits-in-a-Byte/inquiremb/blob/production/client/src/imgs/poll-draft-area.png)
 
 ## Anonymous and Private Posting
-There are two additional ways to modify posts in Inquire: anonymous posting and private posting. Anonymous posting allows users to create their post without showing any type of personal identifier. Private posting makes it so only those with permissions to view private posts in your class can see the post you make. Private posting is only allowed for Announcements and Questions since Polls need to be public in order for people to contribute to them.
+There are two additional ways to modify posts in Inquire: anonymous posting and private posting. Anonymous posting allows users to create their post without showing any type of personal identifier. Private posting makes it so only those with permissions to view private posts in your class can see the post you make. Private posting is not allowed for Polls since Polls need to be public in order for people to contribute to them.
 
-To make a post anonymous, click the "Make Anonymous" button located at the bottom of the draft area for any type of post (circled in red in the image below). Similarly, to make a post private, click the "Make Private" button located at the bottom of the draft area for Announcements and Questions (circled in blue in the image below).
+To make a post anonymous, click the "Make Anonymous" button located at the bottom of the draft area for any type of post (circled in red in the image below). Similarly, to make a post private, click the "Make Private" button located at the bottom of the draft area for General Posts, Questions and Announcements (circled in blue in the image below).
 
 ![anonymous and private](https://github.com/5-Bits-in-a-Byte/inquiremb/blob/production/client/src/imgs/anon-and-priv.png)
 
