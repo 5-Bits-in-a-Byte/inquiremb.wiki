@@ -1,10 +1,10 @@
 # Classroom Interaction
-With inquire, classroom interaction has never been easier. Inquire provides three different types of posts for students and instructors to use: Questions, Announcements, and Polls. These three posts all have a different color associated with them so they're easy to differentiate; Questions are blue, Announcements are orange, and Polls are green. Students and instructors can also comment and reply on any of these types of posts, making interaction flexible and easy to attain.
+With inquire, classroom interaction has never been easier. Inquire provides four different types of posts for students and instructors to use: General Posts, Questions, Announcements, and Polls. These four posts all have a different color associated with them so they're easy to differentiate; General Posts are grey, Questions are blue, Announcements are orange, and Polls are green. Students and instructors can also comment and reply on any of these types of posts, making interaction flexible and easy to attain.
 
 This documentation will describe how to utilize the classroom interaction tools provided to users with Inquire.
 
-## Questions and Announcements
-Questions and Announcements behave almost identically on Inquire. To draft either of these post types, first navigate to the course you want to create the Question/Announcement in. Once you're in the post feed section, click the "Draft Post" button located in the options panel on the right side of the screen (the button circled in the image below).
+## General Posts, Questions, and Announcements
+General Posts, Questions, and Announcements all behave almost identically on Inquire. To draft any of these post types, first navigate to the course you want to create the General Post/Question/Announcement in. Once you're in the post feed section, click the "Draft Post" button located in the options panel on the right side of the screen (the button circled in the image below).
 
 ![draft post button](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/draft-post.png)
 
