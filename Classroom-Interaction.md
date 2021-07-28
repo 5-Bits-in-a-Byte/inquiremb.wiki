@@ -9,11 +9,11 @@ General Posts, Questions, and Announcements all behave almost identically on Inq
 
 ![draft post button](https://github.com/5-Bits-in-a-Byte/inquiremb/blob/production/client/src/imgs/draft-post.png)
 
-This button should take you to the draft area for General Posts, Questions, and Announcements (like shown in the image below). This draft area defaults to General Posts. If you want to make a Question or an Announcement instead, click the appropriate button located at the top of the draft area (the three buttons are circled in the image below), and vice versa for switching back to a General Post.
+This button should take you to the draft area for General Posts, Questions, and Announcements (like shown in the image below). This draft area defaults to General Posts. If you want to make a Question or an Announcement instead, click the appropriate button located at the top of the draft area (circled in the image below), and vice versa for switching back to a General Post.
 
 ![draft area image](https://github.com/5-Bits-in-a-Byte/inquiremb/blob/production/client/src/imgs/draft-area.png)
 
-Once you've selected either Question or Announcement, you simply give your post a title and content and then you can submit it. View the documentation on the [markdown editor](https://github.com/5-Bits-in-a-Byte/message-board/wiki/Markdown-Editor) to find out more on how to draft your content.
+Once you've selected either General Post, Question, or Announcement, you simply give your post a title and content and then you can submit it. View the documentation on the [markdown editor](https://github.com/5-Bits-in-a-Byte/message-board/wiki/Markdown-Editor) to find out more on how to draft your content.
 
 ## Polls
 To create Polls, first navigate to the course you want to create the Poll in. Once you're on the post feed for that course, click the "Draft Poll" button in the options panel on the right hand side of the screen (circled in the image below).
