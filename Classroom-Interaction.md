@@ -6,7 +6,8 @@ This documentation will describe how to utilize the classroom interaction tools 
 ## General Posts, Questions, and Announcements
 General Posts, Questions, and Announcements all behave almost identically on Inquire. To draft any of these post types, first navigate to the course you want to create the General Post/Question/Announcement in. Once you're in the post feed section, click the "Draft Post" button located in the options panel on the right side of the screen (the button circled in the image below).
 
-![draft post button](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/draft-post.png)
+
+![draft post button](https://github.com/5-Bits-in-a-Byte/inquiremb/blob/production/client/src/imgs/draft-post.png)
 
 This button should take you to the draft area for Questions and Announcements (like shown in the image below). This draft area defaults to Questions. If you want to make an Announcement instead, click the Announcement button located to the right of the Question button at the top of the draft area (circled in the image below), and vice versa for switching back to a Question.
 
