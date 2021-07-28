@@ -11,7 +11,7 @@ General Posts, Questions, and Announcements all behave almost identically on Inq
 
 This button should take you to the draft area for Questions and Announcements (like shown in the image below). This draft area defaults to Questions. If you want to make an Announcement instead, click the Announcement button located to the right of the Question button at the top of the draft area (circled in the image below), and vice versa for switching back to a Question.
 
-![draft area image](https://github.com/5-Bits-in-a-Byte/message-board/blob/main/client/src/imgs/draft-area.png)
+![draft area image](https://github.com/5-Bits-in-a-Byte/inquiremb/blob/production/client/src/imgs/draft-area.png)
 
 Once you've selected either Question or Announcement, you simply give your post a title and content and then you can submit it. View the documentation on the [markdown editor](https://github.com/5-Bits-in-a-Byte/message-board/wiki/Markdown-Editor) to find out more on how to draft your content.
 
