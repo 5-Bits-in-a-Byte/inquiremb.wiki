@@ -9,7 +9,7 @@ General Posts, Questions, and Announcements all behave almost identically on Inq
 
 ![draft post button](https://github.com/5-Bits-in-a-Byte/inquiremb/blob/production/client/src/imgs/draft-post.png)
 
-This button should take you to the draft area for Questions and Announcements (like shown in the image below). This draft area defaults to Questions. If you want to make an Announcement instead, click the Announcement button located to the right of the Question button at the top of the draft area (circled in the image below), and vice versa for switching back to a Question.
+This button should take you to the draft area for General Posts, Questions, and Announcements (like shown in the image below). This draft area defaults to General Posts. If you want to make a Question or an Announcement instead, click the appropriate button located at the top of the draft area (the three buttons are circled in the image below), and vice versa for switching back to a General Post.
 
 ![draft area image](https://github.com/5-Bits-in-a-Byte/inquiremb/blob/production/client/src/imgs/draft-area.png)
 
